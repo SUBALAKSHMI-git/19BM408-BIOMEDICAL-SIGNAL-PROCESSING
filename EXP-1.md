@@ -44,12 +44,21 @@ x(n)=a^n sin⁡(ωn)
 6.	Stop the program
 
 # MATLAB CODE:
+<img width="1070" height="1577" alt="image" src="https://github.com/user-attachments/assets/b0aa37cd-426b-43cb-adb6-675636dc8107" />
+<img width="1403" height="1600" alt="image" src="https://github.com/user-attachments/assets/09ebd045-d61c-4794-b2e0-51581d7381d7" />
+
+
 
 
 # OUTPUT GRAPH:
+<img width="984" height="1600" alt="image" src="https://github.com/user-attachments/assets/9abf0dbd-0363-473a-add5-0a54bf601d94" />
+
+
 
 # Result :
 Thus, standard discrete-time signals were successfully generated and plotted using MATLAB.
+<img width="1600" height="469" alt="image" src="https://github.com/user-attachments/assets/a5a7420e-c5b5-4172-bd03-0d7402159664" />
+
 
 
 
